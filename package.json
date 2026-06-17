@@ -1,0 +1,50 @@
+{
+  "name": "@lux/popdd",
+  "version": "0.1.0",
+  "description": "POPDD — Proof of Proof-Driven Development. Cryptographic chain-of-custody for any proof system. Zero dependencies. TypeScript + Node.",
+  "type": "module",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "exports": {
+    ".": {
+      "import": "./dist/index.js",
+      "types": "./dist/index.d.ts"
+    }
+  },
+  "files": [
+    "dist",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "build": "tsc",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "typecheck": "tsc --noEmit"
+  },
+  "keywords": [
+    "popdd",
+    "proof-of-proof",
+    "cryptographic",
+    "chain-of-custody",
+    "audit-trail",
+    "tamper-evident",
+    "decision-receipt",
+    "ed25519",
+    "hmac"
+  ],
+  "author": "Chidi Onyema <chidi@onyema.com>",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/chidionyema/popdd-ts.git"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "devDependencies": {
+    "typescript": "^5.4.0",
+    "vitest": "^2.0.0",
+    "@types/node": "^22.0.0"
+  }
+}
